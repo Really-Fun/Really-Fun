@@ -82,7 +82,7 @@ Open-source десктопный плеер-агрегатор: Яндекс.М�
 ---
 
 ### 📬 Контакты
-<--
+<!--
 [![Telegram](https://img.shields.io/badge/Telegram-@ReallyFun1-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/ReallyFun1)
 [![Email](https://img.shields.io/badge/Email-ilyareztcov%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ilyareztcov@gmail.com)
 [![Habr Career](https://img.shields.io/badge/Хабр_Карьера-reallyfun-6C8CD5?style=flat-square)](https://career.habr.com/reallyfun)
